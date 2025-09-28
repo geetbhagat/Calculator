@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@600&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins","Open Sans"sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: aliceblue;
+}
+.container{
+    position: relative;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px 20px 20px 10px;
+    background-color: #c5c2c2;
+    box-shadow: 0 5px 10px rgb(0,0,0,0.5);
+}
+.display{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 10px;
+    font-size: 30px;
+    text-align: right;
+    margin-bottom: 10px;
+    color: #000;
+}
+.buttons{
+     display: grid;
+     gap: 10px;
+     grid-template-columns: repeat(4, 1fr);
+}
+.buttons button{
+    padding: 10px ;
+    border-radius: 50px;
+    border: none;
+    font-size: 150%;
+    background-color: #959090;
+    cursor: pointer;
+    box-shadow: #959090;
+}
+.buttons button:active{
+    transform: scale(0.99);
+}
+.operator{
+    color: rgb(159, 82, 82);
+}
